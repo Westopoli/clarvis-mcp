@@ -1,0 +1,113 @@
+  Next: I write the notes, read the older modules, and then start stage 2 (the tool design).
+
+● Bash(cd /tmp/older && wc -l tools/term.py actions/tools.py app/identity.py app/scrollback.py)
+  ⎿  120 tools/term.py
+     640 actions/tools.py
+     … +40 lines (ctrl+o to expand)
+  ⎿  Shell cwd was reset to /tmp/beta
+
+● Bash(cd /tmp/older && head -120 app/identity.py)
+  ⎿  from older.types import TermWindow
+     … +118 lines (ctrl+o to expand)
+  ⎿  Shell cwd was reset to /tmp/beta
+
+● Bash(cd /tmp/older && wc -l app/pane.py actions/*.py; grep -n "MODES\|def normalize_mode" -A14 app/pane.py)
+  ⎿  210 app/pane.py
+     … +60 lines (ctrl+o to expand)
+  ⎿  Shell cwd was reset to /tmp/beta
+
+● Bash(cd /tmp/older && sed -n 1,200p app/pane.py)
+     30 lines shown
+
+● Bash(cd /tmp/older && sed -n 200,400p app/pane.py)
+     … +100 lines (ctrl+o to expand)
+  ⎿  Shell cwd was reset to /tmp/beta
+
+● Bash(cd /tmp/older && cat actions/tools.py)
+
+
+     … +102 lines (ctrl+o to expand)                                                                                          
+  ⎿  Shell cwd was reset to /tmp/beta                                                                                         
+
+● Enough read. Writing the notes.                             
+
+● Write(docs/notes.md)                                                
+  ⎿  Wrote 46 lines to docs/notes.md
+       1 # Sample widget: stage 1 notes
+       2                                                                                                                      
+       3 Date: the first week. Plan: `plans/sample-widget-plan.md`, with the open questions listed at the end of
+         the file.                                                                                                            
+       4                                                                                 
+       5 ## Findings                                                                                                          
+       6                                                                                                                    
+       7 1. **The widget can call custom hooks.** A probe hook (`probe.py`, commands `ping`                                   
+         and `echo`) was added as a custom hook. Both commands ran in the demo mode.                                          
+       8 2. **Transport: streamable HTTP on localhost**, `http://127.0.0.1:8765/mcp`. F                                       
+     … +39 lines (~5 KB) (ctrl+o to expand)                                                                                   
+                                                                                                                            
+● Write(~/Projects/beta/DESIGN.md)                                                                  
+  ⎿  Wrote 74 lines to ~/Projects/beta/DESIGN.md
+       1 # Sample widget design (stage 2)
+       2                                                                                                                      
+       3 A small server that reads and drives sample panes in a terminal multiplexer.
+       4 Notes: `docs/notes.md`.                                                                                              
+       5                                                                                 
+       6 ## Shape                                                                                                             
+       7 - Python 3.11+, `mcp>=1.2,<2` (FastMCP), streamable HTTP on `127.0.0.1:8765`, published by a tunnel at
+          `https://example.com/mcp`.                                                                
+       8 - OAuth: `sample_oauth.py` (done, passphrase consent). Every tool requires a valid token.                            
+       9 - Run as a user service (`deploy/sample.service`), restart on failure.                                               
+     … +65 lines (ctrl+o to expand)                                                                                           
+                                                                                                                            
+● Stage 1 is finished and stage 2 (the design) is written. Nothing is built yet beyond the probe.
+
+  Stage 1 notes: docs/notes.md
+  - It records the findings, which older modules to reuse, and what changes from them.                                        
+  - The /exit problem is fixed by opening a shell window and typing the claude command into it.
+  - run_plan is new, since the older tool never had one.                                                                      
+                                                                                          
+  Stage 2 design: ~/Projects/beta/DESIGN.md                                                                                   
+  - Layout: one small file per job (terminal wrapper, input-box parser, pane check, modes, sessions, plans,
+    audit log). server.py only wires the tools together.                                  
+  - Read tools: list_panes, read_pane, pane_status, read_input, pending_prompt.                                               
+  - Act tools:                                                                                                                
+    - send_text, send_command, interrupt, clear_input.
+    - answer_prompt, pick_option, set_mode.
+  - Open tools: open_session, open_window, run_plan.
+  - Page tools: list_pages, read_page, add_page. The list starts empty.
+  - Rules:
+    - Every acting tool needs an explicit pane. There is no "current pane" and no broadcast.
+    - Anything unrecognised is refused: a pane that isn't the app, an unknown input-box layout, or text already in the box.
+    - Every acting call goes in the audit log.
+  - Tests: a fake claude script in a throwaway terminal server, plus sample captures. I'll write those.
+
+  I have two questions before stage 3, since they change what gets built:
+  1. Name: keep the working name, or pick another (Relay, Handset)?
+  2. First pane: should window 0 be drivable too, or only the project panes?
+
+  I'm assuming the working name and all panes unless you say otherwise. Stage 3 starts with the terminal layer, the parser
+  and the fake claude, and it needs your go.
+
+✻ Cogitated for 44s · done 4:49 PM                    
+
+❯ That name is fine. And yes, I'd like it to be able to drive any pane, not just this project's. We should build              
+  it to work for more than this one project. If I add other projects in the future, I'd like to be able to work on            
+  them using this tool too. Go ahead with stage 3.                                                                            
+                                                                                          
+● Bash(mkdir -p /tmp/beta/tests/fixtures && cd /tmp/beta/tests/fixtures && for w in 0 1 2 3; do tmux
+      capture-pane -p -e -J -S -12 -t demo:$w > pane_win…)                  
+  ⎿  Running…                                                                  
+
+✻ Unfurling… (5s · ↓ 535 tokens · thought for 3s)                                                                           
+  ⎿  Tip: Run tasks in the cloud while you keep coding locally · clau.de/web                                                  
+                                                                                          
+───────────────────────────────────────────────────────────────────────────────────────────────────────── plan-sample-widget ─
+❯                                 
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Sonnet 5.5 (medium) ┃ user@host:~/Projects/beta (main) ┃ 28m                                                                
+  ctx [█░░░░░░░░░] 12% ┃ 5h [█████████░] 87% resets 7:40 PM ┃ 7d [███░░░░░░░] 31% resets Thu 2:00 AM                        
+  plan-sample-widget e5b6d6
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · esc to interrupt · ← 2 agents
+                                                                                      ✔ Update installed · Restart to update
+                                                                                                                         /rc
+

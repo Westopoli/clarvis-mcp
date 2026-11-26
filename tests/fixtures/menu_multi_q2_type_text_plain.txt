@@ -1,0 +1,74 @@
+ ▐▛███▛█   Claude Code v2.1.332
+▝▜██████▀  Sonnet 5.5 with high effort · Claude Max
+ ▝▝   ▝▝   /tmp/claude-1000/spike-dir
+
+
+❯ Use the AskUserQuestion tool right now to ask me two questions and then stop, do nothing else: question one single-select 'Which color?' with options   
+  Red, Green, Blue; question two multi-select 'Which fruits?' with options Apple, Pear, Plum.                                                             
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+←  ☐ Color  ☒ Fruits  ✔ Submit  →                                                                                                                         
+                                                                             
+Which fruits?                                                                                                                                             
+
+  1. [✔] Apple                                                                                                                                            
+         Apple                                                                
+  2. [✔] Pear                                                                 
+         Pear                                                         
+  3. [ ] Plum                                                                                                                                           
+         Plum                                                                                                                                           
+❯ 4. [✔] kiwi          
+     Submit                                                                                                                                               
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  5. Chat about this
+
+Enter to select · Tab/Arrow keys to navigate · ctrl+g to edit in VS Code · Esc to cancel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

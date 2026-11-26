@@ -1,0 +1,74 @@
+ ▐▛███▛█   Claude Code v2.1.332
+▝▜██████▀  Sonnet 5.5 with high effort · Claude Max
+ ▝▝   ▝▝   /tmp/claude-1000/spike-dir
+
+
+❯ Use the AskUserQuestion tool right now with exactly ONE question, single-select: 'Which color?' options Red, Green, Blue. Then stop.                    
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ☐ Color                                                                                                                                                  
+                                                                                                                                                        
+Which color?                                                                                                                                              
+
+❯ 1. Red                                                                                                                                                  
+     Red                                                                      
+  2. Green                                                                  
+     Green                                                            
+  3. Blue                                                                                                                                               
+     Blue                                                                                                                                               
+  4. Type something.
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  5. Chat about this
+
+Enter to select · ↑/↓ to navigate · Esc to cancel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

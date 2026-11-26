@@ -1,0 +1,21 @@
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+ ☐ Color                                                                                                                                              
+
+│ Which color should the new widget use for its border?                                         
+
+❯ 1. Red (Recommended)                                                                                                                   
+     The warm option: reads well on dark and light backgrounds, 
+     and matches the existing alert style.                                                   
+  2. Green         
+     The calm option: good contrast, lower urgency.
+  3. Blue
+     The neutral option: matches the existing link color and focus ring.
+  4. Grey
+     The quiet option: the least eye-catching of the four.
+  5. Type something.
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  6. Chat about this
+
+Enter to select · ↑/↓ to navigate · Esc to cancel
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── sample-session ─
+

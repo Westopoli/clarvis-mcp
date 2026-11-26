@@ -1,0 +1,85 @@
+            [38;5;8m│[39m                   [38;5;4m⡰⠁[39m  [38;5;2m⣀⠤⠤[38;5;3m⡤⠯[38;5;2m⠤[38;5;4m⠓⠶[38;5;2m⡒⠒⠒⠒⠒⠑⠤⣀[39m         [38;5;3m⠉⠒⠢⠤⢄⣀[39m      [38;5;8m⡇[39m        [38;5;3m⣀⣀⠤⠤⣀⡀[39m                     [38;5;8m⡇
+[39m            [38;5;8m│[39m          [38;5;3m⡠⠔⠉⠉⠒⠒⠒[38;5;4m⡲⠚[38;5;3m⠢⡤⠴⠮⠤⠔⠊[39m     [38;5;4m⠈⠒⢄[39m     [38;5;2m⠉⠲⢄⡀[39m           [38;5;3m⠉⠒⠢⠤⢄⣀[38;5;8m⡇[38;5;3m⣀⣀⠤⠤⠒⠒⠊⠉[39m     [38;5;3m⠈⠉⠒⢢⣤⣀[38;5;2m⡠⠤⠤⠒⠒⠒⠒⠒⠒⠤⠤⠤⠤⠤⠤⠤⢄⡀
+[39m     [38;5;8m20,000
+[39m     [38;5;8m┤┈┈┈┈┈┈┈[38;5;3m⡠⠔⠉[38;5;8m┈┈┈┈┈[38;5;4m⢀⢔[38;5;2m⡡⠒⠉[38;5;8m┈┈┈┈┈┈┈┈┈┈┈┈┈┈[38;5;4m⠑⠢⣀⣀⣀⣀⣀⣀⣈⣑⣤⣀⣀⣀⡀[38;5;8m┈┈┈┈┈┈┈┈┈┈┈[38;5;3m⠉[38;5;8m┈┈┈┈┈┈┈[38;5;2m⢀⣀⡠⠤⠒⠒⠊⠉⠉⠁[38;5;8m┈┈[38;5;3m⠈⠓⠢⠤⣀⣀⣀⣀⣀⣀⣀⣀⣀[38;5;8m┈┈┈⡇[38;5;2m⠈⠑⠢⢄⡀[38;5;8m┈┈┈┈┈┈┈
+[39m            [38;5;8m│[39m    [38;5;3m⣀⠔⠉[39m      [38;5;4m⢀⠼[38;5;2m⠋⠁[39m                             [38;5;2m⠉⠒⠬[38;5;4m⠭⠶⣢⣤⣀[38;5;2m⣀[39m     [38;5;8m⡇[39m [38;5;2m⢀⣀⠤⠔⠒⠊⠁
+[39m     [38;5;3m⠉⠉⠉⠉⠑⠒⠢⠤⢌⣑⣢[38;5;2m⢄⡀
+[39m            [38;5;8m│[38;5;2m⠒[38;5;3m⣒⠖⠚[38;5;2m⠒⠒⠒⠒⠒⠒⢒[38;5;4m⣒⣞[38;5;5m⣁⠤⠤⠤⠤⠒⠒⠒⠒⠉⠉⠉⠉⠉⠉⠑⠒⠒⠒⠒⠒⠒⠒⠤⠤⠤⠤⠤⠤⠤⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀[38;5;4m⠉⠙⠛⠭⢍⣑[38;5;2m⠊⠉⠁[38;5;5m⢀⣀⣀⣀⣀⣀⣀⣀⠤⠤⠤⠤⠤⠤⠤⠤⠒⠒⠒⠒⠒⠒⠒⠒⠒⠤⠤⠤⠤⠤⣀⣀⣀⣀⡀
+[39m     [38;5;3m⠉⠉⠓⠲⢤[39m [38;5;3mb[38;5;2mc
+[39m          [38;5;8m0
+[39m     [38;5;8m┤[38;5;3m⠞[38;5;4m⠒⠒⠒⠚⠋⠉⠉⠉⠉⠉[38;5;8m┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈[38;5;5m⠉⠉⠉⠉⠉⠉[38;5;4m⠉⠉⠉⠉⠉⠉⠉⠙⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠚⠛⠛⠛⠛⠛⠛⠒⠒⠒⠒⠒[39m [38;5;4ma[38;5;5md
+
+[39m     [38;5;8m└┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬
+[39m            [38;5;8m│[38;5;2m⠒[38;5;3m⣒⠖⠚[38;5;2m⠒⠒⠒⠒⠒⠒⢒[38;5;4m⣒⣞[38;5;5m⣁⠤⠤⠤⠤⠒⠒⠒⠒⠉⠉⠉⠉⠉⠉⠑⠒⠒⠒⠒⠒⠒⠒⠤⠤⠤⠤⠤⠤⠤⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀[38;5;4m⠉⠙⠛⠭⢍⣑[38;5;2m⠊⠉⠁[38;5;5m⢀⣀⣀⣀⣀⣀⣀⣀⠤⠤⠤⠤⠤⠤⠤⠤⠒⠒⠒⠒⠒⠒⠒⠒⠒⠤⠤⠤⠤⠤⣀⣀⣀⣀⡀[39m      [38;5;3m⠉⠉⠓⠲⢤[39m [38;5;3mb[38;5;2mc
+[39m          [38;5;8m0[39m [38;5;8m┤[38;5;3m⠞[38;5;4m⠒⠒⠒⠚⠋⠉⠉⠉⠉⠉[38;5;8m┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈[38;5;5m⠉⠉⠉⠉⠉⠉[38;5;4m⠉⠉⠉⠉⠉⠉⠉⠙⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠚⠛⠛⠛⠛⠛⠛⠒⠒⠒⠒⠒[39m [38;5;4ma[38;5;5md
+[39m            [38;5;8m└┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬
+[39m             [38;5;8mSep[39m [38;5;8m7[39m       [38;5;8mSep[39m [38;5;8m14[39m      [38;5;8mSep[39m [38;5;8m21[39m      [38;5;8mSep[39m [38;5;8m28[39m      [38;5;8mOct[39m [38;5;8m5[39m       [38;5;8mOct[39m [38;5;8m12[39m      [38;5;8mOct[39m [38;5;8m19[39m      [38;5;8mOct[39m [38;5;8m26[39m      [38;5;8mNov[39m [38;5;8m2[39m   [38;5;8mNov[39m [38;5;8m9
+[39m                                                                         build tim…t drops                    release …ep done
+
+[38;5;231m●[39m Review done. Report: [38;5;153mnotes/sample-review.md[39m (appendices and scripts in the folder of the
+  same name). Not committed. Nothing else in the repo touched.
+
+  [1mVerdict
+
+[0m  Mostly tidy: 92% of functions have a direct test. Not careless in any obvious way. Surface tells from the
+  checklist almost all absent. Deeper structural signals present, four of them strong.
+
+  [1mMethod
+
+[0m  - Checklist first: 49 signals from published guides, each graded by how well it is supported. Several popular
+    tells have no measured backing; marked as such.
+  - Own measurements: duplication, function size, call graph from the main program, churn by line age, commit mix.
+  - Seven independent read-only passes plus sanitizer builds and a mutation probe on scratch copies. Every headline
+    claim re-checked by hand.
+
+  [1mStrong[0m [1msignals
+
+[0m  1. [1mBuilt[0m [1mto[0m [1mthe[0m [1mtest,[0m [1mnot[0m [1mthe[0m [1mapp.[0m 420 of 811 public functions (52%) unreachable from the main program;
+     all called by tests. 47 are empty stubs, 44 of them in one generator. The project's own audit agrees: 15 of
+     1,314 rules have a qualifying test.
+  2. [1mProcess[0m [1moutgrew[0m [1mproduct.[0m Last five weeks: about 6k lines of app code against about 140k lines of tests,
+     tooling, documents. 74% of commits touch no app file. Six process changes in seven weeks, each left its tooling.
+     Chart above: app code peaked at 50.5k lines in the week of Sep 21, about 1k a week since mid-October (last week
+     partial, commits stop Nov 12).
+  3. [1mTests[0m [1mgood,[0m [1mnet[0m [1mdown.[0m Mutation probe: 13 of 14 planted faults caught, so tests not hollow. But 3 caught only
+     by whole-run hashes, 137 tests already red on main (most by design), and the nightly test run has failed at
+     start-up every night since Nov 6 with nothing reporting it.
+  4. [1mRules[0m [1mlive[0m [1min[0m [1mprose.[0m 14 of 21 hard rules have no enforcing mechanism. The README describes a process
+     retired eleven days ago; 10 of 15 checked claims stale.
+
+  Also present: over half of the client code is not the shipped app, yet exports include all of it plus test files;
+  17.6% of lines rewritten within two weeks of being written (published figure 5.7%, rough comparison); save reports
+  success without checking the write.
+
+  [1mClean
+
+[0m  Zero compiler warnings. No memory errors under sanitizers across 95 hostile inputs. Determinism rule enforced by
+  lint. No magic numbers, no made-up packages, no leaked secrets, no mocks, no leftovers, commit messages match diffs
+  12 of 12.
+
+  [1mReading
+
+[0m  Opposite of the usual failure. Every mistake got answered with more process, never with deletion. The fence around
+  functions works; the app runs through a narrower door (34 commands) that fewer tests guard. All eight recorded
+  "done but not" incidents sit in that gap.
+
+  [1mCaveats
+
+[0m  - Samples small (14 mutants, 25 to 45 tests per sample); read as shape, not rate.
+  - Several first-pass heuristics were wrong; corrections listed in report section 6.
+  - The client test suites were not run.
+
+  Most urgent single item: the nightly run, dead ten nights. Say the word to commit the report on a branch.
+
+[38;5;246m✻[39m [38;5;246mBrewed[39m [38;5;246mfor[39m [38;5;246m1h[39m [38;5;246m22m[39m [38;5;246m36s[39m [38;5;246m·[39m [38;5;246mdone[39m [38;5;246m9:07[39m [38;5;246mPM
+
+[38;5;244m──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[39m❯ [2mcommit[0m [2mthe[0m [2mreport[0m [2mon[0m [2ma[0m [2mbranch
+[0m[38;5;244m──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[39m  [1m[38;5;87mFable[0m [1m[38;5;87m5.2[0m[38;5;246m [1m[38;5;208m(xhigh)[0m[38;5;246m [1m[95m┃[0m[38;5;246m [1m[32muser@host[0m[38;5;246m:[1m[38;5;87m~/Projects/beta[0m[38;5;246m [36m(main)[38;5;246m [1m[95m┃[0m[38;5;246m [1m[38;5;87m188h38m
+[0m  [38;5;246mctx[39m [1m[32m[███░░░░░░░][0m[38;5;246m [1m[32m31%
+[0m  [1m[38;5;208mBeta[0m [1m[38;5;208mcode[0m [1m[38;5;208mreview[0m [1m[38;5;208mnotes[0m[38;5;246m [1m[97m74e7a1
+[0m  [38;5;211m⏵⏵[39m [38;5;211mbypass[39m [38;5;211mpermissions[39m [38;5;211mon[38;5;246m (shift+tab[39m [38;5;246mto[39m [38;5;246mcycle)[39m [38;5;246m·[39m [38;5;246m←[39m [38;5;246m2[39m [38;5;246magents
+[39m                                                                                      [38;5;114m✔[39m [38;5;114mUpdate[39m [38;5;114minstalled[39m [38;5;114m·[39m [38;5;114m/restart[39m [38;5;114mto[39m [38;5;114mapply
+[39m                                                                                      [38;5;246mnew[39m [38;5;246mtask?[39m [38;5;153m/clear[38;5;246m to[39m [38;5;246msave[39m [38;5;153m308.6k[39m [38;5;153mtokens
+

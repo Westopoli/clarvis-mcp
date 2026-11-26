@@ -1,0 +1,85 @@
+     [2m… +102 lines (ctrl+o to expand)[0m                                                                                          
+[38;5;246m  ⎿  Shell cwd was reset to /tmp/beta[39m                                                                                         
+
+[38;5;231m●[39m Enough read. Writing the notes.                             
+
+[38;5;114m●[39m [1mWrite[0m(]8;id=5ps2yq;file:///tmp/beta/docs/notes.md\docs/notes.md]8;;\)                                                
+[38;5;246m  ⎿  [39mWrote [1m46[0m lines to [1m]8;id=5ps2yq;file:///tmp/beta/docs/notes.md\docs/notes.md]8;;\
+[0m     [2m  1 [0m# Sample widget: stage 1 notes
+     [2m  2 [0m                                                                                                                     
+     [2m  3 [0mDate: the first week. Plan: `plans/sample-widget-plan.md`, with the open questions listed at the end of
+     [2m    [0mthe file.                                                                                                            
+     [2m  4 [0m                                                                                
+     [2m  5 [0m## Findings                                                                                                          
+     [2m  6 [0m                                                                                                                   
+     [2m  7 [0m1. **The widget can call custom hooks.** A probe hook (`probe.py`, commands `ping`                                   
+     [2m    [0mand `echo`) was added as a custom hook. Both commands ran in the demo mode.                                          
+     [2m  8 [0m2. **Transport: streamable HTTP on localhost**, `http://127.0.0.1:8765/mcp`. F                                       
+     [38;5;246m… +39 lines (~5 KB) (ctrl+o to expand)[39m                                                                                   
+                                                                                                                            
+[38;5;114m●[39m [1mWrite[0m(]8;id=gbeakt;file:///tmp/beta/DESIGN.md\~/Projects/beta/DESIGN.md]8;;\)                                                                  
+[38;5;246m  ⎿  [39mWrote [1m74[0m lines to [1m]8;id=gbeakt;file:///tmp/beta/DESIGN.md\~/Projects/beta/DESIGN.md]8;;\
+[0m     [2m  1 [0m# Sample widget design (stage 2)
+     [2m  2 [0m                                                                                                                     
+     [2m  3 [0mA small server that reads and drives sample panes in a terminal multiplexer.
+     [2m  4 [0mNotes: `docs/notes.md`.                                                                                              
+     [2m  5 [0m                                                                                
+     [2m  6 [0m## Shape                                                                                                             
+     [2m  7 [0m- Python 3.11+, `mcp>=1.2,<2` (FastMCP), streamable HTTP on `127.0.0.1:8765`, published by a tunnel at
+     [2m    [0m `https://example.com/mcp`.                                                                
+     [2m  8 [0m- OAuth: `sample_oauth.py` (done, passphrase consent). Every tool requires a valid token.                            
+     [2m  9 [0m- Run as a user service (`deploy/sample.service`), restart on failure.                                               
+     [38;5;246m… +65 lines (ctrl+o to expand)[39m                                                                                           
+                                                                                                                            
+[38;5;231m●[39m Stage 1 is finished and stage 2 (the design) is written. Nothing is built yet beyond the probe.
+
+  [1mStage 1 notes:[0m [38;5;153mdocs/notes.md
+[39m  - It records the findings, which older modules to reuse, and what changes from them.                                        
+  - The [38;5;153m/exit[39m problem is fixed by opening a shell window and typing the [38;5;153mclaude[39m command into it.
+  - [38;5;153mrun_plan[39m is new, since the older tool never had one.                                                                      
+                                                                                          
+  [1mStage 2 design:[0m [38;5;153m~/Projects/beta/DESIGN.md[39m                                                                                   
+  - [1mLayout:[0m one small file per job (terminal wrapper, input-box parser, pane check, modes, sessions, plans,
+    audit log). [38;5;153mserver.py[39m only wires the tools together.                                  
+  - [1mRead tools:[0m [38;5;153mlist_panes[39m, [38;5;153mread_pane[39m, [38;5;153mpane_status[39m, [38;5;153mread_input[39m, [38;5;153mpending_prompt[39m.                                               
+  - [1mAct tools:[0m                                                                                                                
+    - [38;5;153msend_text[39m, [38;5;153msend_command[39m, [38;5;153minterrupt[39m, [38;5;153mclear_input[39m.
+    - [38;5;153manswer_prompt[39m, [38;5;153mpick_option[39m, [38;5;153mset_mode[39m.
+  - [1mOpen[0m [1mtools:[0m [38;5;153mopen_session[39m, [38;5;153mopen_window[39m, [38;5;153mrun_plan[39m.
+  - [1mPage[0m [1mtools:[0m [38;5;153mlist_pages[39m, [38;5;153mread_page[39m, [38;5;153madd_page[39m. The list starts empty.
+  - [1mRules:
+[0m    - Every acting tool needs an explicit pane. There is no "current pane" and no broadcast.
+    - Anything unrecognised is refused: a pane that isn't the app, an unknown input-box layout, or text already in the box.
+    - Every acting call goes in the audit log.
+  - [1mTests:[0m a fake [38;5;153mclaude[39m script in a throwaway terminal server, plus sample captures. I'll write those.
+
+  I have two questions before stage 3, since they change what gets built:
+  1. [1mName:[0m keep the working name, or pick another (Relay, Handset)?
+  2. [1mFirst[0m [1mpane:[0m should window 0 be drivable too, or only the project panes?
+
+  I'm assuming the working name and all panes unless you say otherwise. Stage 3 starts with the terminal layer, the parser
+  and the fake [38;5;153mclaude[39m, and it needs your go.
+
+[38;5;246m✻[39m [38;5;246mCogitated for 44s ·[39m [38;5;246mdone[39m [38;5;246m4:49[39m [38;5;246mPM[39m                    
+
+[38;5;246m[48;5;237m❯ [38;5;231mThat name is fine. And yes, I'd like it to be able to drive any pane, not just this project's. We should build [39m             
+  [38;5;231mit to work for more than this one project. If I add other projects in the future, I'd like to be able to work on[39m            
+  [38;5;231mthem using this tool too. Go ahead with stage 3.[39m                                                                            
+[49m                                                                                          
+[38;5;246m●[39m [1mBash[0m(mkdir -p /tmp/beta/tests/fixtures && cd /tmp/beta/tests/fixtures && for w in 0 1 2 3; do tmux
+      capture-pane -p -e -J -S -12 -t demo:$w > pane_win…)                  
+[38;5;246m  ⎿  Running…[39m                                                                  
+
+[38;5;174m✻[39m [38;5;216mUnfurling…[38;5;174m [38;5;246m(5s · ↓[39m [38;5;246m535 tokens · thought for 3s)[39m                                                                           
+[38;5;246m  ⎿  Tip: Run tasks in the cloud while you keep coding locally · clau.de/web[39m                                                  
+                                                                                          
+[38;5;244m───────────────────────────────────────────────────────────────────────────────────────────────────────── plan-sample-widget ─
+[38;5;246m❯ [39m                                
+[38;5;244m──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[39m  [1m[38;5;87mSonnet 5.5[0m[38;5;246m [1m[38;5;208m(medium)[0m[38;5;246m [1m[95m┃[0m[38;5;246m [1m[32muser@host[0m[38;5;246m:[1m[38;5;87m~/Projects/beta[0m[38;5;246m [36m(main)[38;5;246m [1m[95m┃[0m[38;5;246m [1m[38;5;87m28m[0m                                                                
+  [38;5;246mctx [1m[32m[█░░░░░░░░░][0m[38;5;246m [1m[32m12%[0m[38;5;246m [1m[95m┃[0m[38;5;246m 5h [1m[33m[█████████░][0m[38;5;246m [1m[33m87%[0m[38;5;246m [1m[97mresets 7:40 PM[0m[38;5;246m [1m[95m┃[0m[38;5;246m 7d [1m[32m[███░░░░░░░][0m[38;5;246m [1m[32m31%[0m[38;5;246m [1m[97mresets Thu 2:00 AM[0m                        
+  [1m[38;5;208mplan-sample-widget[0m[38;5;246m [1m[97me5b6d6
+[0m  [38;5;211m⏵⏵[39m [38;5;211mbypass[39m [38;5;211mpermissions[39m [38;5;211mon[38;5;246m (shift+tab[39m [38;5;246mto[39m [38;5;246mcycle)[39m [38;5;246m·[39m [38;5;246mesc[39m [38;5;246mto[39m [38;5;246minterrupt[39m [38;5;246m·[39m [38;5;246m←[39m [38;5;246m2[39m [38;5;246magents
+[39m                                                                                      [38;5;114m✔[39m [38;5;114mUpdate[39m [38;5;114minstalled[39m [38;5;114m·[39m [38;5;114mRestart[39m [38;5;114mto[39m [38;5;114mupdate
+[39m                                                                                                                         [38;5;114m]8;id=ykkk8s;https://example.com/rc?from=cli\/rc]8;;\
+

@@ -1,0 +1,21 @@
+[38;5;246m──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[38;5;16m[48;5;153m ☐ Color [39m[49m                                                                                                                                             
+
+[2m│[0m [1m[38;5;231mWhich color should the new widget use for its border?[0m                                         
+
+[38;5;153m❯[39m [38;5;246m1.[39m [38;5;153mRed (Recommended)[39m                                                                                                                   
+     [38;5;246mThe warm option: reads well on dark and light backgrounds, 
+[39m     [38;5;246mand matches the existing alert style.[39m                                                   
+  [38;5;246m2.[39m Green         
+     The calm option: good contrast, lower urgency.
+[39m  [38;5;246m3.[39m Blue
+     The neutral option: matches the existing link color and focus ring.
+[39m  [38;5;246m4.[39m Grey
+     The quiet option: the least eye-catching of the four.
+[39m  [38;5;246m5.[39m [38;5;246mType[39m [38;5;246msomething.
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[39m  6. Chat about this
+
+[38;5;246mEnter[39m [38;5;246mto[39m [38;5;246mselect[39m [38;5;246m·[39m [38;5;246m↑/↓[39m [38;5;246mto[39m [38;5;246mnavigate[39m [38;5;246m·[39m [38;5;246mEsc[39m [38;5;246mto[39m [38;5;246mcancel
+[38;5;244m────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────[39m [38;5;244msample-session[39m [38;5;244m─
+

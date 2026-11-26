@@ -1,0 +1,69 @@
+  The [38;5;153mvmctl[39m warning about a missing config is harmless. You can ignore it.
+
+[38;5;246m✻[39m [38;5;246mBrewed[39m [38;5;246mfor[39m [38;5;246m7s[39m [38;5;246m·[39m [38;5;246mdone[39m [38;5;246m12:37[39m [38;5;246mPM
+
+[48;5;237m❯ [38;5;231mclose the vm[39m                                                                                                        
+
+[38;5;114m[49m●[39m [1mBash[0m(vmctl stop demo-vm; vmctl status demo-vm)
+[38;5;246m [39m [38;5;246m⎿[39m [38;5;246m [39mDomain 'demo-vm' stopped
+
+     stopped
+
+[38;5;231m●[39m VM [38;5;153mdemo-vm[39m powered off. State: stopped.
+
+[38;5;246m✻[39m [38;5;246mChurned[39m [38;5;246mfor[39m [38;5;246m5s[39m [38;5;246m·[39m [38;5;246mdone[39m [38;5;246m10:03[39m [38;5;246mAM
+
+[48;5;237m❯ [38;5;231mstart the vm[39m                                                                                                        
+
+[38;5;114m[49m●[39m [1mBash[0m(vmctl start demo-vm; vmctl status demo-vm)
+[38;5;246m [39m [38;5;246m⎿[39m [38;5;246m [39mDomain 'demo-vm' started
+
+     running
+
+[38;5;231m●[39m VM [38;5;153mdemo-vm[39m started and running. Console: 192.0.2.10.
+
+[38;5;246m✻[39m [38;5;246mCogitated[39m [38;5;246mfor[39m [38;5;246m3s[39m [38;5;246m·[39m [38;5;246mdone[39m [38;5;246m3:24[39m [38;5;246mPM
+
+[48;5;237m❯ [38;5;231mclose the vm[39m                                                                                                        
+
+[38;5;114m[49m●[39m [1mBash[0m(vmctl stop demo-vm; vmctl status demo-vm)
+[38;5;246m [39m [38;5;246m⎿[39m [38;5;246m [39mDomain 'demo-vm' stopped
+
+     stopped
+
+[38;5;231m●[39m VM [38;5;153mdemo-vm[39m powered off. State: stopped.
+
+[38;5;246m✻[39m [38;5;246mWorked[39m [38;5;246mfor[39m [38;5;246m3s[39m [38;5;246m·[39m [38;5;246mdone[39m [38;5;246m4:35[39m [38;5;246mPM
+
+[48;5;237m❯ [38;5;231mstart the vm[39m                                                                                                        
+
+[38;5;114m[49m●[39m [1mBash[0m(vmctl start demo-vm; vmctl status demo-vm)
+[38;5;246m [39m [38;5;246m⎿[39m [38;5;246m [39mDomain 'demo-vm' started
+
+     running
+
+[38;5;231m●[39m VM [38;5;153mdemo-vm[39m started and running. Console: 192.0.2.10.
+
+[38;5;246m✻[39m [38;5;246mWorked[39m [38;5;246mfor[39m [38;5;246m5s[39m [38;5;246m·[39m [38;5;246mdone[39m [38;5;246m9:42[39m [38;5;246mAM
+
+[48;5;237m❯ [38;5;231mclose the vm[39m                                                                                                        
+
+[38;5;114m[49m●[39m [1mBash[0m(vmctl stop demo-vm; vmctl status demo-vm)                            
+[38;5;246m  ⎿  [39mDomain 'demo-vm' stopped                                                                                 
+                                                                                                  
+     stopped                                                                                                          
+
+[38;5;231m●[39m VM [38;5;153mdemo-vm[39m powered off. State: stopped.
+
+[38;5;246m✻[39m [38;5;246mCooked for 4s · done 12:22 PM[39m                    
+
+[38;5;244m──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[39m❯ [2mstart the vm[0m                                                                                                        
+[38;5;244m──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[39m  [1m[38;5;87mSonnet 5.5[0m[38;5;246m [1m[38;5;208m(high)[0m[38;5;246m [1m[95m┃[0m[38;5;246m [1m[32muser@host[0m[38;5;246m:[1m[38;5;87m~/Projects/alpha[0m[38;5;246m [36m(feature/demo)[38;5;246m [1m[95m┃[0m[38;5;246m [1m[38;5;87m418h55m[0m                                             
+  [38;5;246mctx [1m[32m[█░░░░░░░░░][0m[38;5;246m [1m[32m9%[0m[38;5;246m [1m[95m┃[0m[38;5;246m 7d [1m[32m[██░░░░░░░░][0m[38;5;246m [1m[32m17%[0m[38;5;246m [1m[97mresets Thu 2:00 AM[0m                                                      
+  [1m[38;5;208mDemo VM[0m[38;5;246m [1m[97m907717[0m                                                                                  
+  [38;5;211m⏵⏵ bypass permissions on[38;5;246m (shift+tab to cycle) · PR[39m [4m[38;5;220m]8;id=lkd3j2;https://example.com/alpha/pull/4\#4[0m[38;5;246m]8;;\ · ← 2 agents[39m                                                  
+                                                                              [38;5;114m✔ Update installed · /restart to apply
+
+

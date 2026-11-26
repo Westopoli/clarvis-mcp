@@ -1,0 +1,89 @@
+        
+  Use SKIP_CHECK=1 to skip the host check.
+
+  ***********************
+  Setup cancelled.
+  user@host:/tmp/sample-installer$
+
+● Bash(vmctl list --all 2>/dev/null | grep -E 'demo|state')
+  ⎿  demo-vm:
+       State: stopped
+       Memory: 4096 MiB
+     … +15 lines (ctrl+o to expand)
+
+● The sample installer checks for a config file first. One option is missing. Add it, then run the installer
+  again:
+
+  ! ./sample-installer.run --prefix /opt/sample
+
+  ! SKIP_CHECK=1 ./sample-installer.run -i
+
+  The vmctl warning about a missing config is harmless. You can ignore it.
+
+✻ Brewed for 7s · done 12:37 PM
+
+❯ close the vm                                                                                                        
+
+● Bash(vmctl stop demo-vm; vmctl status demo-vm)
+  ⎿  Domain 'demo-vm' stopped
+
+     stopped
+
+● VM demo-vm powered off. State: stopped.
+
+✻ Churned for 5s · done 10:03 AM
+
+❯ start the vm                                                                                                        
+
+● Bash(vmctl start demo-vm; vmctl status demo-vm)
+  ⎿  Domain 'demo-vm' started
+
+     running
+
+● VM demo-vm started and running. Console: 192.0.2.10.
+
+✻ Cogitated for 3s · done 3:24 PM
+
+❯ close the vm                                                                                                        
+
+● Bash(vmctl stop demo-vm; vmctl status demo-vm)
+  ⎿  Domain 'demo-vm' stopped
+
+     stopped
+
+● VM demo-vm powered off. State: stopped.
+
+✻ Worked for 3s · done 4:35 PM
+
+❯ start the vm                                                                                                        
+
+● Bash(vmctl start demo-vm; vmctl status demo-vm)
+  ⎿  Domain 'demo-vm' started
+
+     running
+
+● VM demo-vm started and running. Console: 192.0.2.10.
+
+✻ Worked for 5s · done 9:42 AM
+
+❯ close the vm                                                                                                        
+
+● Bash(vmctl stop demo-vm; vmctl status demo-vm)                            
+  ⎿  Domain 'demo-vm' stopped                                                                                 
+                                                                                                  
+     stopped                                                                                                          
+
+● VM demo-vm powered off. State: stopped.
+
+✻ Cooked for 4s · done 12:22 PM                    
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ start the vm                                                                                                        
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Sonnet 5.5 (high) ┃ user@host:~/Projects/alpha (feature/demo) ┃ 418h55m                                             
+  ctx [█░░░░░░░░░] 9% ┃ 7d [██░░░░░░░░] 17% resets Thu 2:00 AM                                                      
+  Demo VM 907717                                                                                  
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · PR #4 · ← 2 agents                                                  
+                                                                              ✔ Update installed · /restart to apply
+
+

@@ -1,0 +1,113 @@
+  Charting commits by week.
+
+● Bash(python3 scripts/chart.py --weeks 12)
+  ⎿  wrote chart
+
+● Weekly lines of code by area:
+
+     60,000
+            │
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            │                   ⡰⠁  ⣀⠤⠤⡤⠯⠤⠓⠶⡒⠒⠒⠒⠒⠑⠤⣀         ⠉⠒⠢⠤⢄⣀      ⡇        ⣀⣀⠤⠤⣀⡀                     ⡇
+            │          ⡠⠔⠉⠉⠒⠒⠒⡲⠚⠢⡤⠴⠮⠤⠔⠊     ⠈⠒⢄     ⠉⠲⢄⡀           ⠉⠒⠢⠤⢄⣀⡇⣀⣀⠤⠤⠒⠒⠊⠉     ⠈⠉⠒⢢⣤⣀⡠⠤⠤⠒⠒⠒⠒⠒⠒⠤⠤⠤⠤⠤⠤⠤⢄⡀
+     20,000
+     ┤┈┈┈┈┈┈┈⡠⠔⠉┈┈┈┈┈⢀⢔⡡⠒⠉┈┈┈┈┈┈┈┈┈┈┈┈┈┈⠑⠢⣀⣀⣀⣀⣀⣀⣈⣑⣤⣀⣀⣀⡀┈┈┈┈┈┈┈┈┈┈┈⠉┈┈┈┈┈┈┈⢀⣀⡠⠤⠒⠒⠊⠉⠉⠁┈┈⠈⠓⠢⠤⣀⣀⣀⣀⣀⣀⣀⣀⣀┈┈┈⡇⠈⠑⠢⢄⡀┈┈┈┈┈┈┈
+            │    ⣀⠔⠉      ⢀⠼⠋⠁                             ⠉⠒⠬⠭⠶⣢⣤⣀⣀     ⡇ ⢀⣀⠤⠔⠒⠊⠁
+     ⠉⠉⠉⠉⠑⠒⠢⠤⢌⣑⣢⢄⡀
+            │⠒⣒⠖⠚⠒⠒⠒⠒⠒⠒⢒⣒⣞⣁⠤⠤⠤⠤⠒⠒⠒⠒⠉⠉⠉⠉⠉⠉⠑⠒⠒⠒⠒⠒⠒⠒⠤⠤⠤⠤⠤⠤⠤⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⠉⠙⠛⠭⢍⣑⠊⠉⠁⢀⣀⣀⣀⣀⣀⣀⣀⠤⠤⠤⠤⠤⠤⠤⠤⠒⠒⠒⠒⠒⠒⠒⠒⠒⠤⠤⠤⠤⠤⣀⣀⣀⣀⡀
+     ⠉⠉⠓⠲⢤ bc
+          0
+     ┤⠞⠒⠒⠒⠚⠋⠉⠉⠉⠉⠉┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠙⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠚⠛⠛⠛⠛⠛⠛⠒⠒⠒⠒⠒ ad
+
+     └┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬
+            │⠒⣒⠖⠚⠒⠒⠒⠒⠒⠒⢒⣒⣞⣁⠤⠤⠤⠤⠒⠒⠒⠒⠉⠉⠉⠉⠉⠉⠑⠒⠒⠒⠒⠒⠒⠒⠤⠤⠤⠤⠤⠤⠤⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⠉⠙⠛⠭⢍⣑⠊⠉⠁⢀⣀⣀⣀⣀⣀⣀⣀⠤⠤⠤⠤⠤⠤⠤⠤⠒⠒⠒⠒⠒⠒⠒⠒⠒⠤⠤⠤⠤⠤⣀⣀⣀⣀⡀      ⠉⠉⠓⠲⢤ bc
+          0 ┤⠞⠒⠒⠒⠚⠋⠉⠉⠉⠉⠉┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠉⠙⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠚⠛⠛⠛⠛⠛⠛⠒⠒⠒⠒⠒ ad
+            └┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬───────────┬
+             Sep 7       Sep 14      Sep 21      Sep 28      Oct 5       Oct 12      Oct 19      Oct 26      Nov 2   Nov 9
+                                                                         build tim…t drops                    release …ep done
+
+● Review done. Report: notes/sample-review.md (appendices and scripts in the folder of the
+  same name). Not committed. Nothing else in the repo touched.
+
+  Verdict
+
+  Mostly tidy: 92% of functions have a direct test. Not careless in any obvious way. Surface tells from the
+  checklist almost all absent. Deeper structural signals present, four of them strong.
+
+  Method
+
+  - Checklist first: 49 signals from published guides, each graded by how well it is supported. Several popular
+    tells have no measured backing; marked as such.
+  - Own measurements: duplication, function size, call graph from the main program, churn by line age, commit mix.
+  - Seven independent read-only passes plus sanitizer builds and a mutation probe on scratch copies. Every headline
+    claim re-checked by hand.
+
+  Strong signals
+
+  1. Built to the test, not the app. 420 of 811 public functions (52%) unreachable from the main program;
+     all called by tests. 47 are empty stubs, 44 of them in one generator. The project's own audit agrees: 15 of
+     1,314 rules have a qualifying test.
+  2. Process outgrew product. Last five weeks: about 6k lines of app code against about 140k lines of tests,
+     tooling, documents. 74% of commits touch no app file. Six process changes in seven weeks, each left its tooling.
+     Chart above: app code peaked at 50.5k lines in the week of Sep 21, about 1k a week since mid-October (last week
+     partial, commits stop Nov 12).
+  3. Tests good, net down. Mutation probe: 13 of 14 planted faults caught, so tests not hollow. But 3 caught only
+     by whole-run hashes, 137 tests already red on main (most by design), and the nightly test run has failed at
+     start-up every night since Nov 6 with nothing reporting it.
+  4. Rules live in prose. 14 of 21 hard rules have no enforcing mechanism. The README describes a process
+     retired eleven days ago; 10 of 15 checked claims stale.
+
+  Also present: over half of the client code is not the shipped app, yet exports include all of it plus test files;
+  17.6% of lines rewritten within two weeks of being written (published figure 5.7%, rough comparison); save reports
+  success without checking the write.
+
+  Clean
+
+  Zero compiler warnings. No memory errors under sanitizers across 95 hostile inputs. Determinism rule enforced by
+  lint. No magic numbers, no made-up packages, no leaked secrets, no mocks, no leftovers, commit messages match diffs
+  12 of 12.
+
+  Reading
+
+  Opposite of the usual failure. Every mistake got answered with more process, never with deletion. The fence around
+  functions works; the app runs through a narrower door (34 commands) that fewer tests guard. All eight recorded
+  "done but not" incidents sit in that gap.
+
+  Caveats
+
+  - Samples small (14 mutants, 25 to 45 tests per sample); read as shape, not rate.
+  - Several first-pass heuristics were wrong; corrections listed in report section 6.
+  - The client test suites were not run.
+
+  Most urgent single item: the nightly run, dead ten nights. Say the word to commit the report on a branch.
+
+✻ Brewed for 1h 22m 36s · done 9:07 PM
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ commit the report on a branch
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Fable 5.2 (xhigh) ┃ user@host:~/Projects/beta (main) ┃ 188h38m
+  ctx [███░░░░░░░] 31%
+  Beta code review notes 74e7a1
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · ← 2 agents
+                                                                                      ✔ Update installed · /restart to apply
+                                                                                      new task? /clear to save 308.6k tokens
+

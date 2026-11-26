@@ -1,0 +1,108 @@
+❯ yes                                                                                                                         
+
+● helper(Draft the sample plan)       
+  ⎿  Backgrounded agent (↓ to manage · ctrl+o to expand)
+
+● The sample plan is being drafted now. I'll read it before it goes to you.
+
+  It covers three things:                                                                                                      
+  - The order of the checks: layout only, then colour only, then pairs, then one feature at a time. Each check is
+    compared with its feature-free control.
+  - The measures: break-even size, items drawn, and margin, shown as curves or regions with no single pass mark.
+  - How to compare: every earlier result is run on the first build and on today's.
+
+  The output is one page, with the decisive runs as clips.
+
+  The plan ends with only the questions not yet answered. Still running: the trace.
+
+✻ Waiting for 2 background agents to finish         
+
+● Agent "Draft the sample plan" finished · 1m 37s                                                                            
+
+● The sample plan is drafted on its own branch and not merged. I haven't read it in full yet.                      
+
+  Findings: the notes hold no per-case result for the four sample layouts. The only result on file is the first
+  review of the week, plus the earlier percentages. The plan says so wherever a result is missing, and the colour
+  comparison will say the same.                                                                                               
+
+  Build plan: six pieces, P1 to P6, with the colour column held until that fix lands.
+
+  Questions only you can answer (each has a default if you'd rather not think about it):
+
+● User answered Claude's questions:                                                                                           
+  ⎿  · How should the sample check scan sizes? (notes.md left this undecided) → Ratio first, grid where it flips
+     (Recommended)
+     · Should a failing part (one pair or one factor) ever block anything, such as a release? → Block on layout breaking 
+     only                                                                                                                     
+     · Should the colour check also cover the wide layouts (narrow, medium, wide), or stay at narrow? → Include   
+     wide layouts                                                                                                             
+                                                                                                                     
+● Agent "Why the sample run is not finished" finished · 11m 36s                                                               
+                                                                                                                              
+● The trace points to a candidate fix that would flip case 2, so I need your call before building. Variant A fixes
+  the end-of-case-1 stall but makes case 2 come out the other way, which contradicts the earlier result. · summary
+
+● User answered Claude's questions:                                                                                         
+  ⎿  · Variant A (the old rule) is the only one that ends both cases, but it flips case 2 the other way, 
+     against the earlier result. What should I do? → Show me both side by side, I'd like to make an informed   
+     decision                                                                                       
+
+● helper(Render before/after sample clips)                                                                                    
+  ⎿  Backgrounded agent (↓ to manage · ctrl+o to expand)                                                                      
+
+● A helper is now rendering the comparison for you to decide from. It covers both cases under four versions: the
+  first approved build, today's, the retry removed, and variant A (the old rule).
+
+  The page will give each version a clip with its counter and the result beside it. All the clips of one case share the
+  same view, so you can compare them directly. The page will put the version table next to the clips, and it will             
+  include the stall numbers.                                                                                                
+                                                                                                                            
+  I'll publish it as one page, and send the link when the renders finish. The long case takes a while to render.            
+                                                            
+  Your three answers are recorded, and I'll fold them into the plan on its branch:                                            
+  - Size scan: ratio first, then the full grid where a result flips.
+  - Blocking: only the layout-breaking check blocks a release; other flags stay signals.
+  - Colour check: includes the wide layouts.                                                                                  
+
+✻ Waiting for 1 background agent to finish              
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯ /test
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  ❯ …ting-strategy (testing-strategy)  (sample) Design test strategies and test plans. Trigger with "how should we     
+                                       test", "test strategy for", "write tests for", "test plan", "what tests do we need",…
+    /bug-hunt                          Evidence-driven bug investigation. Use whenever the user says /bug-hunt, "still   
+                                       broken", "debug this", "isolate the bug", "don't guess prove it", "prove this hypoth…
+    /restart                           Restart on 2.1.331 and keep this session                                             
+    /context                           Visualize current context usage as a colored grid                                  
+    /output-style                      List output styles or switch to one                                                  
+    /sample:investigate-first          (sample) Diagnose ambiguous failures before editing. Use for unknown causes,        
+                                       intermittent behavior, performance regressions, or investigations needing evidence-r…
+    /sample:architecture               (sample) Create or evaluate an architecture decision record (ADR). Use when     
+                                       choosing between technologies (e.g., Kafka vs SQS), documenting a design decision wi…
+    /release-notes                     View release notes                                                                
+    /team-mode                         Single-command parallel-agent build. Use when the user wants to build a feature
+                                       with parallel sub-agents — phrases like "split this", "fan out the work", "run th…
+    /team-mode-strict                  Stricter sibling of /team-mode for delicate, high-consequence codebases where an  
+                                       extra verification pass is worth the token cost — production data pipelines, payment…
+    /sample:small-patch                (sample) Fix bugs and small behavior changes at the narrowest responsible layer. Use
+                                       when regression proof, preserved surrounding behavior, and task-relevant tests matte…
+    /verify                            Try your change and report if it works                                               
+    /run                               Launch this project’s app to see your change working                             
+    /skill-creator                     Create new skills, modify and improve existing skills, and measure skill performance.
+                                       Use when users want to create a skill from scratch, edit, or optimize an existing sk…
+                                                                                             
+                                                                                        
+                                                                                        
+                                                                                                                            
+                                                                                                                            
+                                                                                                                           
+                                                                                                                            
+                                                                                                                          
+                                                                                                                            
+                                                                                                                          
+                                                                                                                            
+                                                                                                                       
+                                                                                                                            
+                                                                               
+
