@@ -90,7 +90,7 @@ for word in "$REAL_USER" "$REAL_HOST" "$REAL_HOME"; do
     [[ ${#word} -ge 3 ]] || continue
     ! grep -qiF -- "$word" "$CFG/config.toml" || fail "config.toml template contains '$word'"
 done
-grep -qF "$(cat "$PASS")" <<<"$out" || fail "init did not print the passphrase it wrote"
+grep -qF -- "$(cat "$PASS")" <<<"$out" || fail "init did not print the passphrase it wrote"
 ok "init: passphrase 600, dirs 700, template has no user, host or home path"
 
 # --- doctor --offline: fails (no session, empty allow-list, no public_url), but reports rather than crashes ---
@@ -159,7 +159,7 @@ old=$(cat "$PASS")
 out=$("$CLI" passphrase --rotate) || fail "passphrase --rotate exited non-zero: $out"
 new=$(cat "$PASS")
 [[ $new != "$old" ]] || fail "passphrase --rotate left the passphrase unchanged"
-grep -qF "$new" <<<"$out" || fail "passphrase --rotate did not print the new passphrase"
+grep -qF -- "$new" <<<"$out" || fail "passphrase --rotate did not print the new passphrase"
 [[ $(mode "$PASS") == 600 ]] || fail "rotated passphrase is $(mode "$PASS"), not 600"
 ok "passphrase --rotate: new value printed, still 600"
 
