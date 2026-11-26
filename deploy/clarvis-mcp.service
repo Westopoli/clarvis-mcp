@@ -1,0 +1,30 @@
+# clarvis-mcp as a systemd USER service (Linux).
+#
+# Install:
+#   uv tool install clarvis-mcp        (or: pipx install clarvis-mcp)
+#   clarvis-mcp init --public-url https://your-tunnel.example
+#   clarvis-mcp doctor
+#   mkdir -p ~/.config/systemd/user
+#   cp clarvis-mcp.service ~/.config/systemd/user/
+#   systemctl --user daemon-reload
+#   systemctl --user enable --now clarvis-mcp
+#
+# To keep it running when you are not logged in:
+#   loginctl enable-linger $USER
+#
+# Settings come from ~/.config/clarvis-mcp/config.toml, not from this file. `serve` runs its own checks
+# (initialised, https public_url, port free) and exits with a message if one fails: see
+#   journalctl --user -u clarvis-mcp
+# If uv or pipx put the command somewhere other than ~/.local/bin, change ExecStart.
+
+[Unit]
+Description=clarvis-mcp MCP server (Claude Talk to Claude Code tabs in tmux)
+After=network-online.target
+
+[Service]
+ExecStart=%h/.local/bin/clarvis-mcp serve
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

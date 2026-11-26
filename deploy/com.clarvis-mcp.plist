@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  clarvis-mcp as a launchd LaunchAgent (macOS).
+
+  Install:
+    uv tool install clarvis-mcp        (or: pipx install clarvis-mcp)
+    clarvis-mcp init                   (then set public_url in ~/.config/clarvis-mcp/config.toml)
+    clarvis-mcp doctor
+    which clarvis-mcp                  (put this path in ProgramArguments below)
+    cp com.clarvis-mcp.plist ~/Library/LaunchAgents/
+    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.clarvis-mcp.plist
+
+  Stop and remove:
+    launchctl bootout gui/$(id -u)/com.clarvis-mcp
+
+  Settings come from ~/.config/clarvis-mcp/config.toml, not from this file. `serve` runs its own checks
+  (initialised, https public_url, port free) and exits with a message if one fails; read the log below.
+  launchd does not expand ~, so replace YOUR_USER with your account name in the paths below. If tmux is
+  not in /usr/bin or /bin (for example Homebrew's /opt/homebrew/bin), add its directory to PATH.
+-->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.clarvis-mcp</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/YOUR_USER/.local/bin/clarvis-mcp</string>
+    <string>serve</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+  </dict>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <dict>
+    <key>Crashed</key>
+    <true/>
+    <key>SuccessfulExit</key>
+    <false/>
+  </dict>
+  <key>ThrottleInterval</key>
+  <integer>10</integer>
+  <key>StandardOutPath</key>
+  <string>/Users/YOUR_USER/Library/Logs/clarvis-mcp.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/YOUR_USER/Library/Logs/clarvis-mcp.log</string>
+</dict>
+</plist>
